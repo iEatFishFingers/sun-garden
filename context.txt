@@ -1,0 +1,12 @@
+i want to use the Mapbox SDK to create an app. 
+
+this app is an app to see where the sun hits certain areas.
+i want to use the use case of beer gardens 
+then later scale to areas where people can be for camping etc
+
+i would need to know to what extent can mapbox can be used in if im going to be making a app it will be purely IOS devlopment using typescript
+
+i am a software developer who developed an app before using AI called ebookvoice. 
+
+im going to be using this app to learn typescript
+
